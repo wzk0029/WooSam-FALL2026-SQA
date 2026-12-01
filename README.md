@@ -1,4 +1,4 @@
-# WooSam-FALL2026-comp5710-project
+# WooSam-FALL2026-SQA
 
 ## Team Name
 **WooSam**
